@@ -1,0 +1,1 @@
+http://japan.zdnet.com/article/35085741/
